@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: campus-lost-found-portal
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: saisrinivas45@gmail.com
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: STUDENT_EMAIL
+        value: karthikvarma@gmail.com
+      - key: STUDENT_PASSWORD
+        sync: false
